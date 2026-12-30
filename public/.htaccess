@@ -1,0 +1,21 @@
+Options -MultiViews
+DirectoryIndex index.html
+RewriteEngine On
+
+# Serve existing media and mirrored asset files directly.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Match the route-specific HTML generated above (for example /about -> about.html).
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+
+# Match the localhost server's fallback for unknown extensionless routes.
+RewriteCond %{REQUEST_URI} !\.[^/]+$
+RewriteRule ^ index.html [L]
+
+AddType application/javascript .mjs
+AddType application/json .json
+AddType font/woff2 .woff2
+AddType video/mp4 .mp4

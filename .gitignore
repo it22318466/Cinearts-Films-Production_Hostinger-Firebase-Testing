@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.firebase/
+*-debug.log
+*serviceAccount*.json
+*firebase-adminsdk*.json
+public/cinearts_assets/Showcase/*.mp4
+public/cinearts_assets/Videos/*.mp4
