@@ -16,7 +16,7 @@ export default function metadata(params, activeLocale) {
         elements: {},
         robots: "max-image-preview:large",
         serializationId: "framer-Tnevc",
-        socialImage: "https://framerusercontent.com/assets/jJVTteuKwWv0XR5ApPiRAV67Ds.svg",
+        socialImage: "https://cinearts_assets/Section%20-11/Background.jpg",
         title: siteMetadata(params, activeLocale).title || "Home",
         viewport: "width=device-width"
     };
